@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy - Micro Zen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        /* Colors extracted from the app screenshot */
+        --bg-deep-green: #1c5237;
+        --surface-green: #2c6246;
+        --accent-orange: #ff9800;
+        --text-primary: #ffffff;
+        --text-secondary: #a0c2b0;
+        --divider: rgba(255, 255, 255, 0.1);
+
+        /* Typography */
+        --font-heading: "Cinzel", serif;
+        --font-body: "Inter", sans-serif;
+      }
+
+      body {
+        font-family: var(--font-body);
+        line-height: 1.6;
+        color: var(--text-primary);
+        background-color: var(--bg-deep-green);
+        margin: 0;
+        padding: 0;
+      }
+
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 40px 20px;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: var(--font-heading);
+        font-weight: 500;
+        letter-spacing: 0.5px;
+      }
+
+      h1 {
+        color: var(--text-primary);
+        font-size: 2.5rem;
+        text-align: center;
+        border-bottom: 1px solid var(--divider);
+        padding-bottom: 20px;
+        margin-bottom: 10px;
+      }
+
+      h2 {
+        color: var(--accent-orange);
+        font-size: 1.5rem;
+        margin-top: 40px;
+        margin-bottom: 15px;
+      }
+
+      p {
+        margin-bottom: 15px;
+        font-weight: 300;
+        color: rgba(255, 255, 255, 0.9);
+      }
+
+      a {
+        color: var(--accent-orange);
+        text-decoration: none;
+        border-bottom: 1px dotted var(--accent-orange);
+        transition: opacity 0.2s;
+      }
+
+      a:hover {
+        opacity: 0.8;
+      }
+
+      ul {
+        margin-bottom: 20px;
+        padding-left: 20px;
+      }
+
+      li {
+        margin-bottom: 8px;
+        font-weight: 300;
+        color: rgba(255, 255, 255, 0.9);
+      }
+
+      strong {
+        font-weight: 600;
+        color: var(--text-primary);
+      }
+
+      .subtitle {
+        text-align: center;
+        color: var(--text-secondary);
+        font-size: 0.9em;
+        margin-bottom: 40px;
+        font-weight: 300;
+      }
+
+      .card {
+        background-color: var(--surface-green);
+        border-radius: 16px;
+        padding: 24px;
+        margin-bottom: 24px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      /* Adjusting h2 inside cards */
+      .card h2 {
+        margin-top: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Privacy Policy</h1>
+
+      <div class="subtitle">
+        <strong>Micro Zen</strong><br />
+        Last updated: July 17, 2026
+      </div>
+
+      <div class="card">
+        <h2>1. Overview</h2>
+        <p>
+          Micro Zen is a mobile application that provides vibration-based guided
+          meditation and relaxation experiences. This Privacy Policy outlines
+          our policies and procedures regarding the collection, use, and
+          disclosure of your information when you use the app.
+        </p>
+        <p>
+          By using Micro Zen, you agree to the terms of this Privacy Policy.
+          <strong
+            >Our core principle is absolute privacy: we do not collect any
+            personal data.</strong
+          >
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>2. Data Collection & Usage</h2>
+        <p>
+          We do not collect, store, or process any Personally Identifiable
+          Information (PII). To function, the app operates entirely on your
+          device. Micro Zen does <strong>not</strong>:
+        </p>
+        <ul>
+          <li>
+            Collect or transmit any personal information (such as name, email,
+            or device IDs).
+          </li>
+          <li>Use analytics, crash reporting, or user tracking services.</li>
+          <li>Require account creation or login.</li>
+          <li>Access your contacts, location, camera, or microphone.</li>
+          <li>Communicate with any external servers.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Local Storage & Data Retention</h2>
+        <p>
+          The app stores a minimal amount of operational data locally on your
+          device using SharedPreferences (Android) or UserDefaults (iOS). This
+          data is strictly limited to:
+        </p>
+        <ul>
+          <li>Your meditation preferences and settings.</li>
+          <li>Tutorial completion status.</li>
+        </ul>
+        <p>
+          <strong>Data Deletion:</strong> Because this data never leaves your
+          device, you have complete control over it. You can permanently delete
+          all associated data at any time simply by clearing the app's
+          cache/storage in your device settings or by uninstalling the
+          application.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>4. Device Permissions</h2>
+        <p>
+          To provide its core functionality, the app requests the following
+          standard device permissions:
+        </p>
+        <ul>
+          <li>
+            <strong>Vibration (Haptics):</strong> Required to generate the
+            guided meditation pulses. No data regarding your use of the
+            vibration motor is recorded or transmitted.
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>5. Third-Party Services & Links</h2>
+        <p>
+          Micro Zen is completely self-contained. It does not contain
+          advertisements, and it does not integrate with any third-party SDKs,
+          advertising networks, or analytics platforms.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>6. User Privacy Rights (GDPR, CCPA, etc.)</h2>
+        <p>
+          Various global privacy laws (including the GDPR in Europe and the CCPA
+          in California) grant users the right to access, modify, or delete
+          their personal data. Because Micro Zen does not collect or store any
+          personal data whatsoever, there is no data for us to provide, modify,
+          or delete upon request. You inherently retain 100% control over your
+          device and usage.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>7. Children's Privacy (COPPA)</h2>
+        <p>
+          Our application is suitable for users of all ages. We do not knowingly
+          collect personally identifiable information from children under the
+          age of 13 (or 16 in certain jurisdictions), nor do we collect it from
+          any adults. If you are a parent or guardian and believe your child has
+          somehow provided personal data through a third-party breach on their
+          device, please contact us.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>8. Changes to This Privacy Policy</h2>
+        <p>
+          We may update our Privacy Policy from time to time. Thus, you are
+          advised to review this page periodically for any changes. We will
+          notify you of any changes by posting the new Privacy Policy on this
+          page with an updated "Last updated" date.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>9. Contact Us</h2>
+        <p>
+          If you have any questions, concerns, or suggestions regarding this
+          Privacy Policy, please contact us at:
+          <a href="mailto:aviv1pro@gmail.com">aviv1pro@gmail.com</a>
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
