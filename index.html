@@ -125,7 +125,7 @@
 
       <div class="subtitle">
         <strong>Micro Zen</strong><br />
-        Last updated: July 17, 2026
+        Last updated: December 25, 2026
       </div>
 
       <div class="card">
@@ -138,49 +138,56 @@
         </p>
         <p>
           By using Micro Zen, you agree to the terms of this Privacy Policy.
-          <strong
-            >Our core principle is absolute privacy: we do not collect any
-            personal data.</strong
-          >
+          <strong>The app collects nothing unless you say yes.</strong>
         </p>
       </div>
 
       <div class="card">
         <h2>2. Data Collection & Usage</h2>
         <p>
-          We do not collect, store, or process any Personally Identifiable
-          Information (PII). To function, the app operates entirely on your
-          device. Micro Zen does <strong>not</strong>:
+          <strong>The app collects nothing unless you say yes.</strong> It asks once whether you want to share usage data. If you say no, or have not answered, it sends no usage data.
+        </p>
+        <p>
+          If you say yes, the app sends:
         </p>
         <ul>
-          <li>
-            Collect or transmit any personal information (such as name, email,
-            or device IDs).
-          </li>
-          <li>Use analytics, crash reporting, or user tracking services.</li>
-          <li>Require account creation or login.</li>
-          <li>Access your contacts, location, camera, or microphone.</li>
-          <li>Communicate with any external servers.</li>
+          <li>When you open the app, and how long it stays on screen</li>
+          <li>When a meditation session starts, finishes or is stopped, whether it had a set length, and how long it lasted. A session finishes when it reaches its set length, or lasts at least a minute if it has none. If you close the app during a session, its length may be sent the next time you open the app, if you still share usage data</li>
+          <li>A random ID for this install of the app</li>
+          <li>Device and app details, such as model, system version, language, app version, the store it came from and, on Android, possibly the link it was installed from</li>
+          <li>App updates, system updates and, on Android, clearing the app's data or removing the app</li>
+          <li>A rough location, such as your city or region, worked out from a shortened form of your internet address</li>
         </ul>
+        <p>
+          We use this only to see whether people finish sessions, how long they meditate and whether they come back. We do not use it for advertising, and we do not collect your advertising ID.
+        </p>
+        <p>
+          You can change your answer in Settings, under Share usage data. If the switch is missing, Google Firebase did not start in time. Close the app fully, not just to the background, and open it again. Turning it off stops collection and tells Google Firebase to clear the usage data waiting on your device. If Google Firebase does not confirm that it stopped, Settings tells you and lets you try again. Turning it off does not delete data already sent, which stays with Google until the retention period ends: 14 months for data tied to an install. Totals that do not single out an install may be kept longer. Google Firebase may also keep its own ID for this install longer. The app does not show you the random ID, so we cannot find or delete the data of one person on request.
+        </p>
+        <p>
+          The app does not require an account, and it does not access your contacts, precise location, camera or microphone.
+        </p>
       </div>
 
       <div class="card">
         <h2>3. Local Storage & Data Retention</h2>
         <p>
           The app stores a minimal amount of operational data locally on your
-          device using SharedPreferences (Android) or UserDefaults (iOS). This
-          data is strictly limited to:
+          device using SharedPreferences or DataStore (Android) or UserDefaults (iOS).
+          This data includes:
         </p>
         <ul>
           <li>Your meditation preferences and settings.</li>
           <li>Tutorial completion status.</li>
+          <li>
+            Session history: when you practiced, and how long each round
+            lasted.
+          </li>
+          <li>Your answer about sharing usage data.</li>
+          <li>If you share usage data and the app goes to the background during a session: that session's length, whether it had a set length and whether it finished. The app deletes this when you return or end the session. If the app closes before that, what happens to the record is settled the next time you open it. If you still share usage data and Google Firebase starts in time and confirms that collection is on, the app deletes the record and sends those details as usage data. If you still share usage data and Google Firebase starts in time but does not confirm that collection is on, the record waits for a later launch. In every other case, the app deletes the record without sending it. Turning sharing off also deletes it.</li>
         </ul>
         <p>
-          <strong>Data Deletion:</strong> Because this data never leaves your
-          device, you have complete control over it. You can permanently delete
-          all associated data at any time simply by clearing the app's
-          cache/storage in your device settings or by uninstalling the
-          application.
+          <strong>Data Deletion:</strong> Your settings, tutorial status and session history stay on your device, apart from any backup your phone makes. The record of an interrupted session is different: the app deletes it, and may send its details as usage data, as described above. You can delete your settings, history and sharing answer from your device at any time by uninstalling the app or, on Android, by clearing the app's storage in your device settings. On iPhone, an ID that Google Firebase saved in the system keychain may remain after you uninstall. If your phone backs up app data, for example with Google or iCloud backup, the backup may keep a copy of what the app stored, including your answer about sharing. Android can restore that copy when you reinstall the app. An iPhone restores it when you restore the phone from the backup. If the restored answer is yes, the app shares usage data without asking again. Neither clearing storage nor uninstalling deletes usage data you agreed to share and that was already sent. Section 2 explains how long it is kept.
         </p>
       </div>
 
@@ -193,18 +200,20 @@
         <ul>
           <li>
             <strong>Vibration (Haptics):</strong> Required to generate the
-            guided meditation pulses. No data regarding your use of the
-            vibration motor is recorded or transmitted.
+            guided meditation pulses. The app does not send your
+            vibration settings.
           </li>
+          <li><strong>Network access (Android):</strong> Used by Google Firebase to send usage data if you agree to share it.</li>
+          <li><strong>Network state (Android):</strong> Lets Google Firebase check whether the phone is online.</li>
+          <li><strong>Keep awake (Android):</strong> Lets Google Firebase keep the phone awake briefly while it sends usage data.</li>
+          <li><strong>Install source (Android):</strong> Lets Google Firebase ask Google Play how the app was installed, which can include the link that led to it.</li>
         </ul>
       </div>
 
       <div class="card">
         <h2>5. Third-Party Services & Links</h2>
         <p>
-          Micro Zen is completely self-contained. It does not contain
-          advertisements, and it does not integrate with any third-party SDKs,
-          advertising networks, or analytics platforms.
+          If you agree to share usage data, Google Firebase Analytics receives and stores it for us, and Google may process it in other countries. See Google's <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>. The app has no advertising.
         </p>
       </div>
 
@@ -213,22 +222,14 @@
         <p>
           Various global privacy laws (including the GDPR in Europe and the CCPA
           in California) grant users the right to access, modify, or delete
-          their personal data. Because Micro Zen does not collect or store any
-          personal data whatsoever, there is no data for us to provide, modify,
-          or delete upon request. You inherently retain 100% control over your
-          device and usage.
+          their personal data. If you never agree to share usage data, we hold no data about you. If you do agree, your consent is the reason we may process it, and you can withdraw it in Settings. We cannot tell which data is yours, because it is tied only to a random ID that the app does not show. Contact us with any request and we will tell you what is possible.
         </p>
       </div>
 
       <div class="card">
         <h2>7. Children's Privacy (COPPA)</h2>
         <p>
-          Our application is suitable for users of all ages. We do not knowingly
-          collect personally identifiable information from children under the
-          age of 13 (or 16 in certain jurisdictions), nor do we collect it from
-          any adults. If you are a parent or guardian and believe your child has
-          somehow provided personal data through a third-party breach on their
-          device, please contact us.
+          The app is not directed at children, and we do not knowingly collect data from children under 13, or under 16 where the law sets that age. The app does not ask for your age. If your child agreed to share usage data, turn it off in Settings and contact us.
         </p>
       </div>
 
